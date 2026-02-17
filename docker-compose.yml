@@ -1,0 +1,13 @@
+services:
+  mongodb:
+    image: mongodb/mongodb-atlas-local:latest
+    ports:
+      - "27017:27017" # Map the default MongoDB port
+    volumes:
+      - ./data/data:/data/db # Persist data
+      - ./data/configdb:/data/configdb # Persist configuration
+    networks:
+      - my-network
+
+networks:
+  my-network:

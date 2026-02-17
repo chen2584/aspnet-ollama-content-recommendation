@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Recommendations.Api/Recommendations.Api.csproj" />
+  <Project Path="Recommendations.AppHost/Recommendations.AppHost.csproj" />
+  <Project Path="Recommendations.ServiceDefaults/Recommendations.ServiceDefaults.csproj" />
+</Solution>
